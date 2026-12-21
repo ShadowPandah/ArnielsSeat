@@ -1,0 +1,12 @@
+{
+  "Nickname": "Arniel’s Seat",
+  "Visibility": "Exclude",
+  "OneLineDescription": "Forward one Arniel drink marker placement from the official College patch.",
+  "LongDescription": "AI-generated Skyrim Special Edition compatibility patcher. Reads the original authors’ optional plugin from Data, checks its masters and forwards one verified drink-marker placement.",
+  "TargetedReleases": [
+    "SkyrimSE"
+  ],
+  "RequiredMods": [
+    "AI Overhaul.esp"
+  ]
+}
